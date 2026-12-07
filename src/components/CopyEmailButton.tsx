@@ -7,7 +7,7 @@ export default function CopyEmailButton() {
 
   async function copyEmail() {
     try {
-      await navigator.clipboard.writeText("ynchenchuh@gmail.com");
+      await navigator.clipboard.writeText("contact@chenchu.dev");
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
     } catch {

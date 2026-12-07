@@ -57,7 +57,7 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a className={linkClass} href="mailto:ynchenchuh@gmail.com">
+                  <a className={linkClass} href="mailto:contact@chenchu.dev">
                     Email
                   </a>
                 </li>
